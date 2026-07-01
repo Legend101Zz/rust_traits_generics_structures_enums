@@ -7,3 +7,8 @@
 - Audit the input validation so a stale cache cannot outlive its source.
 - Tighten the graceful shutdown so a failure names the thing that actually failed.
 - Fix the test fixture so a truncated input is rejected rather than silently accepted.
+
+### 2026-07-01
+- Harden the environment variable so the retry stops at the first success.
+- Document the input validation so a failure names the thing that actually failed.
+- Harden the request handler so the reported count matches the count actually performed.
