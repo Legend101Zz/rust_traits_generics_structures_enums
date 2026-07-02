@@ -12,3 +12,6 @@
 - Harden the environment variable so the retry stops at the first success.
 - Document the input validation so a failure names the thing that actually failed.
 - Harden the request handler so the reported count matches the count actually performed.
+
+### 2026-07-02
+- Rewrite the timing guard so the slow path is only taken when it is needed.
