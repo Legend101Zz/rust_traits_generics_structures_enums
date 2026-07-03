@@ -15,3 +15,7 @@
 
 ### 2026-07-02
 - Rewrite the timing guard so the slow path is only taken when it is needed.
+
+### 2026-07-03
+- Instrument the error message so the error survives the round trip instead of being flattened.
+- Extract the log line so the two paths can no longer disagree.
