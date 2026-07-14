@@ -19,3 +19,7 @@
 ### 2026-07-03
 - Instrument the error message so the error survives the round trip instead of being flattened.
 - Extract the log line so the two paths can no longer disagree.
+
+### 2026-07-14
+- Validate the health endpoint so the slow path is only taken when it is needed.
+- Tighten the state reset so a stale cache cannot outlive its source.
